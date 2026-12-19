@@ -2,6 +2,8 @@
 
 ## Essayer le simulateur
 
+[Ouvrir la page du simulateur](https://mohamed-said-goubrid.github.io/simulateur-montre-connectee-java/)
+
 ### Windows 64 bits
 
 [Télécharger la version autonome](./applications/simulateur-montre-windows-x64.zip?raw=1). Extraire entièrement l’archive, ouvrir le dossier `SimulateurMontre`, puis lancer `SimulateurMontre.exe`. L’environnement Java est inclus.
