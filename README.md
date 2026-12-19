@@ -1,51 +1,54 @@
-# Simulateur de montre connectée personnalisable
+# Simulateur de montre connectée
 
-## Essayer le simulateur
-
-[Ouvrir la page du simulateur](https://mohamed-said-goubrid.github.io/simulateur-montre-connectee-java/)
-
-### Windows 64 bits
-
-[Télécharger la version autonome](./applications/simulateur-montre-windows-x64.zip?raw=1). Extraire entièrement l’archive, ouvrir le dossier `SimulateurMontre`, puis lancer `SimulateurMontre.exe`. L’environnement Java est inclus.
-
-### Linux et macOS
-
-[Télécharger le fichier Java](./applications/simulateur-montre.jar?raw=1). Avec Java 17 ou une version ultérieure installé, ouvrir un terminal dans le dossier du fichier puis lancer `java -jar simulateur-montre.jar`.
-
-
-Application de bureau en Java Swing, réalisée en binôme dans le cadre d’un projet universitaire à l’UPJV. Elle permet de composer un cadran, de prévisualiser son rendu et de conserver une configuration.
+Avec ce projet réalisé en binôme à l’UPJV, nous avons créé une application de bureau en Java Swing. Elle permet de composer un cadran de montre et de voir le résultat dans la fenêtre.
 
 ![Aperçu du simulateur](./docs/apercu.png)
 
-## Fonctionnalités
+## Ce qu’on peut faire
 
-- Personnaliser la forme, le fond et le mode d’affichage de l’heure.
-- Ajouter des éléments comme la date, la batterie, la fréquence cardiaque, la température ou du texte.
-- Positionner les éléments optionnels dans la zone de dessin.
-- Choisir une source de temps et prévisualiser le résultat.
-- Enregistrer et recharger une configuration.
+- Choisir la forme du cadran, son fond et l’affichage de l’heure.
+- Ajouter la date, la batterie, la fréquence cardiaque, la température ou du texte.
+- Déplacer les éléments dans le cadran avec la souris.
+- Choisir la source de l’heure et prévisualiser le résultat.
+- Enregistrer une configuration et la rouvrir plus tard.
 
-## Organisation du code
+## Essayer la montre
 
-| Élément | Rôle |
-| --- | --- |
-| `src/montre/model` | Modèle du cadran, styles et éléments affichés |
-| `src/montre/view` | Fenêtre Swing, zone de dessin et interactions |
-| `src/montre/io` | Enregistrement et chargement des configurations |
-| `src/montre/Main.java` | Point d’entrée de l’application |
+[Voir la page de lancement](https://mohamed-said-goubrid.github.io/simulateur-montre-connectee-java/)
 
-La séparation entre modèle, affichage et entrées-sorties facilite l’évolution des composants.
+### Sur Windows 64 bits
 
-## Compilation et lancement
+1. [Télécharger l’archive](./applications/simulateur-montre-windows-x64.zip?raw=1).
+2. Extraire toute l’archive.
+3. Ouvrir `SimulateurMontre`, puis lancer `SimulateurMontre.exe`.
 
-Installer un JDK, puis lancer depuis la racine du dépôt sous Linux ou macOS.
+Java est déjà inclus dans cette version.
+
+### Sur Linux ou macOS
+
+Télécharger [simulateur-montre.jar](./applications/simulateur-montre.jar?raw=1). Avec Java 17 ou une version plus récente, lancer cette commande depuis le dossier du fichier.
+
+```sh
+java -jar simulateur-montre.jar
+```
+
+## Comment le code est organisé
+
+- `src/montre/model` contient le cadran, ses styles et les éléments qu’on peut y ajouter.
+- `src/montre/view` contient la fenêtre Swing et le dessin du cadran.
+- `src/montre/io` s’occupe de l’enregistrement et du chargement des configurations.
+- `src/montre/Main.java` démarre l’application.
+
+## Compiler les sources
+
+Avec un JDK installé, depuis la racine du dépôt sous Linux ou macOS
 
 ```sh
 sh compile.sh
 sh run.sh
 ```
 
-Sous PowerShell avec le JDK installé
+Sous Windows, on peut aussi compiler dans PowerShell
 
 ```powershell
 New-Item -ItemType Directory -Force bin | Out-Null
@@ -54,12 +57,8 @@ javac -encoding UTF-8 -d bin $files
 java -cp bin montre.Main
 ```
 
-## Rapport du projet
+## Documents
 
-Le [rapport complet](./docs/rapport-montre.pdf) présente le contexte, les choix de modélisation, les classes, l’interface, les résultats et les pistes d’amélioration. La copie publique masque les numéros étudiants de la couverture.
+Le [rapport](./docs/rapport-montre.pdf) explique la modélisation, les classes et l’interface. Le [diaporama](./docs/diaporama-montre.pdf) reprend les étapes du projet.
 
-Le [diaporama du projet](./docs/diaporama-montre.pdf) présente aussi les objectifs, l’architecture et la démonstration.
-
-## Compétences mobilisées
-
-Java · Programmation orientée objet · Swing · Encapsulation · Abstraction · Organisation en packages
+Les numéros étudiants sont masqués sur la couverture du rapport public.
