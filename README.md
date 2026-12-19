@@ -45,6 +45,8 @@ java -cp bin montre.Main
 
 Le [rapport complet](./docs/rapport-montre.pdf) présente le contexte, les choix de modélisation, les classes, l’interface, les résultats et les pistes d’amélioration. La copie publique masque les numéros étudiants de la couverture.
 
+Le [diaporama du projet](./docs/diaporama-montre.pdf) présente aussi les objectifs, l’architecture et la démonstration.
+
 ## Compétences mobilisées
 
 Java · Programmation orientée objet · Swing · Encapsulation · Abstraction · Organisation en packages
