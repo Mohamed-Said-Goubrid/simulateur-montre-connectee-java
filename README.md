@@ -1,37 +1,50 @@
-# Simulateur de montre connectée
+# Simulateur de montre connectée personnalisable
 
-Application de bureau en Java permettant de personnaliser et de prévisualiser une montre connectée. Projet universitaire réalisé en binôme à l’UPJV.
+Application de bureau en Java Swing, réalisée en binôme dans le cadre d’un projet universitaire à l’UPJV. Elle permet de composer un cadran, de prévisualiser son rendu et de conserver une configuration.
 
 ![Aperçu du simulateur](./docs/apercu.png)
 
 ## Fonctionnalités
 
-- Modifier l’apparence du cadran et ses éléments visuels.
-- Afficher l’heure, la date et des informations comme la batterie ou la fréquence cardiaque.
-- Organiser le code autour du modèle, de l’interface Swing et des échanges avec les fichiers.
+- Personnaliser la forme, le fond et le mode d’affichage de l’heure.
+- Ajouter des éléments comme la date, la batterie, la fréquence cardiaque, la température ou du texte.
+- Positionner les éléments optionnels dans la zone de dessin.
+- Choisir une source de temps et prévisualiser le résultat.
+- Enregistrer et recharger une configuration.
 
-## Technologies
+## Organisation du code
 
-Java · Programmation orientée objet · Swing
+| Élément | Rôle |
+| --- | --- |
+| `src/montre/model` | Modèle du cadran, styles et éléments affichés |
+| `src/montre/view` | Fenêtre Swing, zone de dessin et interactions |
+| `src/montre/io` | Enregistrement et chargement des configurations |
+| `src/montre/Main.java` | Point d’entrée de l’application |
 
-## Organisation
+La séparation entre modèle, affichage et entrées-sorties facilite l’évolution des composants.
 
-- `src/montre/model` contient les modèles et les éléments du cadran.
-- `src/montre/view` contient les composants de l’interface.
-- `src/montre/io` regroupe les échanges avec les fichiers.
-- `src/montre/Main.java` est le point d’entrée.
+## Compilation et lancement
 
-## Exécution
-
-Installer un JDK, puis lancer ces commandes depuis la racine du dépôt sous Linux ou macOS.
+Installer un JDK, puis lancer depuis la racine du dépôt sous Linux ou macOS.
 
 ```sh
 sh compile.sh
 sh run.sh
 ```
 
-Sous Windows, compiler les fichiers Java dans un répertoire de sortie et lancer la classe `montre.Main` avec le JDK.
+Sous PowerShell avec le JDK installé
 
-## Cadre du projet
+```powershell
+New-Item -ItemType Directory -Force bin | Out-Null
+$files = Get-ChildItem -Path src -Recurse -Filter *.java | Select-Object -ExpandProperty FullName
+javac -encoding UTF-8 -d bin $files
+java -cp bin montre.Main
+```
 
-Le travail a été réalisé en binôme dans le cadre de la licence informatique à l’UPJV.
+## Rapport du projet
+
+Le [rapport complet](./docs/rapport-montre.pdf) présente le contexte, les choix de modélisation, les classes, l’interface, les résultats et les pistes d’amélioration. La copie publique masque les numéros étudiants de la couverture.
+
+## Compétences mobilisées
+
+Java · Programmation orientée objet · Swing · Encapsulation · Abstraction · Organisation en packages
