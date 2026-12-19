@@ -1,5 +1,16 @@
 # Simulateur de montre connectée personnalisable
 
+## Essayer le simulateur
+
+### Windows 64 bits
+
+[Télécharger la version autonome](./applications/simulateur-montre-windows-x64.zip?raw=1). Extraire entièrement l’archive, ouvrir le dossier `SimulateurMontre`, puis lancer `SimulateurMontre.exe`. L’environnement Java est inclus.
+
+### Linux et macOS
+
+[Télécharger le fichier Java](./applications/simulateur-montre.jar?raw=1). Avec Java 17 ou une version ultérieure installé, ouvrir un terminal dans le dossier du fichier puis lancer `java -jar simulateur-montre.jar`.
+
+
 Application de bureau en Java Swing, réalisée en binôme dans le cadre d’un projet universitaire à l’UPJV. Elle permet de composer un cadran, de prévisualiser son rendu et de conserver une configuration.
 
 ![Aperçu du simulateur](./docs/apercu.png)
