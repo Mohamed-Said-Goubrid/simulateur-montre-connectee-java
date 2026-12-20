@@ -1,8 +1,8 @@
 # Simulateur de montre connectée
 
-Avec ce projet réalisé en binôme à l’UPJV, nous avons créé une application de bureau en Java Swing. Elle permet de composer un cadran de montre et de voir le résultat dans la fenêtre.
-
 ![Aperçu du simulateur](./docs/apercu.png)
+
+Avec ce projet réalisé en binôme à l’UPJV, nous avons créé une application de bureau en Java Swing. Elle permet de composer un cadran de montre et de voir le résultat dans la fenêtre.
 
 ## Ce qu’on peut faire
 
